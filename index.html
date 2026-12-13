@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kesari VR — Android Apps</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg-top: #0A111E;
+      --bg-bottom: #0C1522;
+      --surface: #142033;
+      --ink: #EAF1FA;
+      --muted: #8C9DB4;
+      --mint: #79E0C1;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 40px 20px;
+    }
+    main { max-width: 680px; margin: 0 auto; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      margin-top: 24px;
+    }
+    h1 { font-size: 2rem; font-weight: 300; margin: 0 0 8px; }
+    h2 { font-size: 1.15rem; margin: 0 0 8px; }
+    p { color: var(--muted); margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    a { color: var(--mint); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Kesari VR</h1>
+    <p>Mobile applications by Rajmohan.</p>
+    <section class="card">
+      <h2>Breathee</h2>
+      <p>Visual breathing timer for Android (<code>com.kesari.vr.breathee</code>).</p>
+      <div class="links">
+        <a href="./breathee/">App Overview</a>
+        <a href="./breathee/privacy-policy.html">Privacy Policy</a>
+        <a href="mailto:rajmohan141089@gmail.com">Support</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
